@@ -1,6 +1,6 @@
 # RattleDB
 
-A distributed wide-column database for Open Rattle, written in [Rattle](https://github.com/openrattleorg/rattle). It is our own design: a server you run, and a client crate your program uses.
+A wide-column database for Open Rattle, in the family of ScyllaDB and Apache Cassandra, written in [Rattle](https://github.com/openrattleorg/rattle). It is our own design: a server you run, and a client crate your program uses. It is meant to run well on one server, with more servers added later.
 
 **Status: design only. Nothing is built yet.** The plan is in [DESIGN.md](DESIGN.md); comments and changes to it are welcome.
 
