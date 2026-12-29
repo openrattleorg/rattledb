@@ -21,9 +21,7 @@ The first version speaks a subset of the CQL binary protocol, version 4, so that
 
 Writes go to a commit log, then to an in-memory table that is flushed to sorted files on disk. Compaction merges those files in the background. After a crash, the commit log is replayed.
 
-## Ideas taken from ScyllaDB
-
-Ideas only: no code is copied.
+## Performance principles
 
 | Idea | What it means here | When |
 |---|---|---|
