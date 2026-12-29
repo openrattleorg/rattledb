@@ -1,0 +1,13 @@
+schema: documentation
+document: DOCUMENTATION
+body:
+  # every root document, exactly; add each new one here
+  ownership:
+    MISTAKES.yaml: Lessons, each bound to its check.
+    TODO.yaml: Open work only.
+    MYTHOS-QUESTIONS.yaml: Open questions batched for one Mythos consultation.
+    DISK-GC.yaml: Folders kept outside the checkout; which may be deleted and which stay.
+    AUDIT.yaml: Lanes over every source area; open findings only.
+    DOCUMENTATION.yaml: The root documents.
+    README.md: What RattleDB is and where it stands.
+    DESIGN.md: The design proposal.

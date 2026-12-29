@@ -1,0 +1,6 @@
+schema: mistakes
+document: MISTAKES
+# key -> the checks that fail if the mistake returns (test:PATH::NAME, gate:PATH, lint:PATH, workflow:PATH, RT-/OPT- id)
+enforcement: {}
+# key -> cause, prevention, guards; a fix commit adds or cites one with a Mistake: KEY trailer
+lessons: {}

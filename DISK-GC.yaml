@@ -1,0 +1,11 @@
+schema: disk-gc
+document: DISK-GC
+# Start from: python3 /Volumes/noler-projects/noler-audit/tools/redtest/disk_gc_declarations.py draft --repo .
+# Three empty lists say that this repository keeps nothing outside its checkout.
+# budget_gb: 60          the cap on all disposable folders together; required once folders has a row
+# folders row:   path, idle_days, low_space, rebuilt_by
+# permanent row: path, why
+# managed row:   path, cleaned_by, status, max_gb
+folders: []
+permanent: []
+managed: []
